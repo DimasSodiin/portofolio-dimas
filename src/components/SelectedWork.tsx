@@ -14,10 +14,10 @@ export const PROJECTS_DATA: Project[] = [
     title: "Saras AI",
     figmaUrl: "https://www.figma.com/proto/jdYuH8a5415iuDIRN0IA7o/SARAS-AI-%7C%7C-INFEST-2024?node-id=116-844&p=f&t=w9T5Kods0o9RktG5-1&scaling=scale-down&content-scaling=fixed&page-id=11%3A47",
     behanceUrl: "", // Isi jika ada link Behance
-    category: "Health · AI · Mobile",
+    category: "UI/UX · Mobile App",
     description:
       "An AI-powered health app offering health monitoring, lifestyle recommendations, and medication support in one place.",
-    highlights: ["health tech", "AI", "mobile UI", "onboarding"],
+    highlights: ["UI/UX Design", "Health Tech", "AI", "Prototype"],
     image: "/images/projects/saras-ai.jpg",
     steppedPanel: true,
     details: {
@@ -44,10 +44,10 @@ export const PROJECTS_DATA: Project[] = [
     title: "LAZISMU Banyumas",
     figmaUrl: "https://www.figma.com/proto/E9BLDrD971sK0tnctheduY/Redesign-Website-Lazismu-Banyumas?node-id=1165-3528&p=f&t=kahSaePx81J0rXnY-1&scaling=min-zoom&content-scaling=fixed&page-id=643%3A587", // Isi jika ada link Figma
     behanceUrl: "", // Isi jika ada link Behance
-    category: "Website Redesign · UX/UI",
+    category: "UI/UX · Website Redesign",
     description:
       "A comprehensive website redesign improving information architecture, donation flows, and overall digital experience for a humanitarian organization.",
-    highlights: ["UX research", "information architecture", "responsive"],
+    highlights: ["UI/UX Design", "UX Research", "Wireframe", "Responsive"],
     image: "/images/projects/lazismu.jpg",
     steppedPanel: false,
     details: {
@@ -69,15 +69,100 @@ export const PROJECTS_DATA: Project[] = [
     },
   },
   {
-    id: "travel-app",
+    id: "chili-aiot",
     number: "03",
+    title: "Chili Monitoring Dashboard",
+    githubUrl: "https://github.com/DimasSodiin/TA-Smart-Farming", // Ganti dengan link repository GitHub milikmu
+    category: "AIoT · Web Dashboard",
+    description:
+      "A web dashboard for real-time environmental monitoring of cayenne pepper nurseries, integrated with IoT sensors via MQTT and Gemini AI care recommendations.",
+    highlights: ["Laravel", "Tailwind CSS", "MQTT", "Gemini AI"],
+    image: "/images/projects/chili-aiot.png",
+    gallery: [
+      "/images/projects/chili-aiot.png",
+      "/images/projects/chili-aiot-1.png",
+      "/images/projects/chili-aiot-2.png",
+    ],
+    steppedPanel: false,
+    details: {
+      overview:
+        "A web-based monitoring dashboard built for a final-year thesis project to track environmental conditions in cayenne pepper nurseries in real time. It ingests sensor telemetry over LoRa and MQTT into MariaDB, and integrates Gemini AI to analyze conditions and suggest seedling care actions.",
+      problem:
+        "Manual inspection in chili nurseries makes it hard to catch rapid microclimate shifts—such as temperature, humidity, and soil pH—that directly affect young seedling growth.",
+      solution:
+        "Built a responsive Laravel and Tailwind CSS dashboard connected to a Python MQTT bridge and MariaDB, featuring live sensor charts, CSV log exports, and automated Gemini AI insights.",
+      role: "Web & IoT Developer",
+      timeline: "Final Project (2025–2026)",
+      tools: [
+        "Laravel",
+        "Tailwind CSS",
+        "MariaDB",
+        "MQTT (Mosquitto)",
+        "Python",
+        "Gemini AI API",
+        "ESP32 & LoRa",
+      ],
+      keyFeatures: [
+        "Real-time monitoring of air temperature, air humidity, soil moisture, soil pH, and light intensity with trend charts",
+        "Automated environmental analysis and seedling care recommendations powered by Gemini AI",
+        "Historical monitoring logs with CSV data export",
+        "End-to-end sensor pipeline: ESP32 → LoRa → ESP32 Receiver → MQTT → Python Bridge → MariaDB → Laravel Dashboard",
+      ],
+    },
+  },
+  {
+    id: "pawpal-web",
+    number: "04",
+    title: "PawPal Web",
+    githubUrl: "https://github.com/DimasSodiin/PawPal",
+    category: "Web Development · PHP",
+    description:
+      "A web application for managing pet boarding services—covering pet records, transactions, role-based access, and PDF report exports.",
+    highlights: ["PHP Native", "MySQL", "Bootstrap 4", "PDF Report"],
+    image: "/images/projects/pawpal-web.png",
+    gallery: [
+      "/images/projects/pawpal-web.png",
+      "/images/projects/pawpal-web-1.png",
+      "/images/projects/pawpal-web-2.png",
+    ],
+    steppedPanel: false,
+    details: {
+      overview:
+        "PawPal Web is a web-based pet care management system built to streamline pet records, transaction tracking, user management, and reporting. Equipped with dedicated administrator and user dashboards to keep daily boarding operations organized in a single platform.",
+      problem:
+        "Manual pet boarding administration often leads to scattered pet records, error-prone transaction tracking, and time-consuming operational reporting.",
+      solution:
+        "Developed a web application using native PHP, MySQL, and Bootstrap featuring role-based authentication, full CRUD for pets and transactions, and automated PDF report generation.",
+      role: "Web Developer",
+      timeline: "2024",
+      tools: [
+        "PHP Native",
+        "MySQL",
+        "MySQLi",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap 4.5.2",
+      ],
+      keyFeatures: [
+        "Dedicated administrator and user dashboards to access and manage system activities",
+        "Pet Management: create, read, update, and delete pet records and care details",
+        "Transaction Management: structured recording and tracking of pet boarding transactions",
+        "User Authentication: login, registration, and role-based access control",
+        "Report Management: operational reporting with built-in PDF export",
+      ],
+    },
+  },
+  {
+    id: "travel-app",
+    number: "05",
     title: "Travel App",
     figmaUrl: "https://www.figma.com/proto/ZaxY3kr1fNfJSmyg82YQmr/TravelApp?node-id=17-1683&p=f&t=KCQ9L9SiD8Xm9BSs-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=17%3A1683", // Isi jika ada link Figma
     behanceUrl: "https://www.behance.net/gallery/259018595/Mobile-Travel-APP", // Isi jika ada link Behance
-    category: "Travel · Mobile",
+    category: "UI/UX · Mobile App",
     description:
       "A mobile travel assistant for trip planning, bookings, destination discovery, and real-time updates.",
-    highlights: ["travel", "mobile UI", "authentication flow"],
+    highlights: ["UI/UX Design", "Travel", "Mobile UI", "Prototype"],
     image: "/images/projects/travel-app.jpg",
     steppedPanel: true,
     details: {
@@ -100,14 +185,14 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     id: "pawpal",
-    number: "04",
+    number: "06",
     title: "PawPal",
     figmaUrl: "https://www.figma.com/proto/sEHbsvSYghUAknts5OWirv/PawPal?t=xTAiApSNz6898CLG-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=33-63", // Isi jika ada link Figma
     behanceUrl: "https://www.behance.net/gallery/259018875/PawPal-Pets-Care-APP", // Isi jika ada link Behance
-    category: "Pet Care · Management App",
+    category: "UI/UX · Mobile App",
     description:
       "A pet boarding management app giving managers an efficient, organized way to run boarding services.",
-    highlights: ["management app", "mobile UI", "branding"],
+    highlights: ["UI/UX Design", "Pet Care", "Mobile UI", "Branding"],
     image: "/images/projects/pawpal.jpg",
     steppedPanel: false,
     details: {
@@ -130,14 +215,14 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     id: "furniture-shop",
-    number: "05",
+    number: "07",
     title: "Furniture Shop",
     figmaUrl: "", // Isi jika ada link Figma
     behanceUrl: "https://www.behance.net/gallery/175951081/Furniture-App", // Isi jika ada link Behance
-    category: "E-commerce · Mobile",
+    category: "UI Design · Mobile App",
     description:
       "A minimal e-commerce app concept for browsing, saving, and buying furniture.",
-    highlights: ["e-commerce", "mobile UI", "visual hierarchy"],
+    highlights: ["UI Design", "E-Commerce", "Mobile UI", "Minimalist"],
     image: "/images/projects/furniture-shop.jpg",
     steppedPanel: true,
     details: {
@@ -160,14 +245,14 @@ export const PROJECTS_DATA: Project[] = [
   },
   {
     id: "courseku",
-    number: "06",
+    number: "08",
     title: "CourseKu",
     figmaUrl: "https://www.figma.com/proto/gcrlrGvhihg5pwKbxwbv6Z/CourseKu.?node-id=61-1357&p=f&t=oKyJU2rYKdFcsyVG-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A7&starting-point-node-id=61%3A1357&show-proto-sidebar=1", // Isi jika ada link Figma
     behanceUrl: "https://www.behance.net/gallery/175889803/Online-Course-CourseKu", // Isi jika ada link Behance
-    category: "Education · Mobile",
+    category: "UI/UX · Mobile App",
     description:
       "A mobile learning app concept with a clean onboarding and course browsing experience.",
-    highlights: ["e-learning", "mobile UI", "onboarding"],
+    highlights: ["UI/UX Design", "E-Learning", "Mobile UI", "Prototype"],
     image: "/images/projects/courseku.jpg",
     steppedPanel: false,
     details: {
@@ -262,6 +347,8 @@ export default function SelectedWork() {
         ...p,
         figmaUrl: p.figmaUrl,
         behanceUrl: p.behanceUrl,
+        githubUrl: p.githubUrl,
+        gallery: p.gallery,
         category: tp.category,
         description: tp.description,
         details: {

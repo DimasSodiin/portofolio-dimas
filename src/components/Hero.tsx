@@ -113,7 +113,7 @@ export default function Hero() {
           transition={{ duration: 1, delay: 1, ease: "easeOut" }}
         >
           <div className="flex flex-col gap-0.5 sm:gap-1">
-            <span className="font-sans text-xl sm:text-3xl lg:text-4xl text-text-primary font-light tracking-tight">6+</span>
+            <span className="font-sans text-xl sm:text-3xl lg:text-4xl text-text-primary font-light tracking-tight">8+</span>
             <span className="font-mono text-[8px] sm:text-[10px] uppercase tracking-wider text-text-secondary">{t.hero.statsProjects}</span>
           </div>
           <div className="flex flex-col gap-0.5 sm:gap-1">

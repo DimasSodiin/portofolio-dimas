@@ -17,11 +17,11 @@
       availability: "Terbuka untuk kolaborasi proyek",
       scrollToExplore: "Eksplorasi portofolio",
       tagline:
-        "Lulusan S1 Teknik Informatika & UI/UX Designer yang berfokus merancang antarmuka web dan aplikasi mobile yang rapi serta mudah digunakan.",
+        "Lulusan S1 Teknik Informatika yang berfokus pada UI/UX Design serta pengembangan website yang rapi dan mudah digunakan.",
       statsProjects: "Proyek Selesai",
       statsAwards: "Penghargaan",
       statsDesigningSince: "Mulai Mendesain",
-      statsTag: "UI/UX · Desain Visual",
+      statsTag: "UI/UX · Web Development",
     },
     // About
     about: {
@@ -29,18 +29,18 @@
       quote:
         "Desain yang baik berawal dari memahami kebutuhan pengguna, lalu menyajikannya lewat tampilan yang sederhana dan nyaman dipakai.",
       bio1:
-        "Saya Dimas Sodiin, lulusan S1 Teknik Informatika Telkom University Purwokerto (IPK 3,84/4,00) yang berfokus pada UI/UX Design dan desain grafis. Saya terbiasa merancang tampilan website maupun aplikasi mobile yang rapi dan konsisten.",
+        "Saya Dimas Sodiin, lulusan S1 Teknik Informatika Telkom University Purwokerto (IPK 3,84/4,00) dengan fokus utama di UI/UX Design dan desain grafis. Selain merancang tampilan website maupun aplikasi mobile, saya juga mempelajari dan mengerjakan pengembangan web.",
       bio2:
-        "Berbekal latar belakang informatika, saya mengerjakan alur perancangan mulai dari menyusun user flow dan wireframe, membuat prototipe di Figma, serta memahami dasar-dasar pemrograman web agar desain lebih realistis saat dikembangkan.",
+        "Berbekal latar belakang informatika, saya terbiasa menyusun user flow, wireframe, dan prototipe di Figma, serta mengimplementasikan tampilan web menggunakan HTML, CSS, Bootstrap, Tailwind CSS, PHP, dan Laravel.",
       profileLabel: "Profil Singkat",
       roleLabel: "Peran Utama",
-      roleVal: "UI/UX Designer",
+      roleVal: "UI/UX Designer & Web Developer",
       backgroundLabel: "Pendidikan",
       backgroundVal: "S1 Teknik Informatika, Telkom University Purwokerto",
       focusLabel: "Fokus Keahlian",
-      focusVal: "UI/UX Design · Prototyping · Design System",
+      focusVal: "UI/UX Design · Prototyping · Web Development",
       toolsLabel: "Tools Utama",
-      toolsVal: "Figma · Illustrator · Canva · VS Code",
+      toolsVal: "Figma · Illustrator · VS Code · Laravel",
       locationLabel: "Domisili",
       locationVal: "Banyumas, Jawa Tengah, Indonesia",
       statsProjects: "Proyek Pilihan",
@@ -53,7 +53,7 @@
       sectionLabel: "Karya Terpilih",
       heading: "Proyek yang dirancang dengan tujuan.",
       subtitle:
-        "Kumpulan desain antarmuka website dan aplikasi mobile untuk berbagai kebutuhan pengguna.",
+        "Kumpulan proyek desain antarmuka serta implementasi website untuk berbagai kebutuhan pengguna.",
       viewOnBehance: "Lihat lebih banyak di Behance",
     },
     // Experience
@@ -179,16 +179,16 @@
         },
         {
           num: "04",
-          title: "Dasar Web & Teknis",
+          title: "Web Development",
           skills: [
             "HTML & CSS",
-            "JavaScript (Dasar)",
-            "PHP (Dasar)",
-            "Flutter (Dasar)",
+            "Tailwind & Bootstrap",
+            "PHP & Laravel",
+            "MySQL",
             "IoT & LoRa",
           ],
           description:
-            "Memahami dasar pengembangan web dan mobile untuk membantu proses implementasi desain, serta memiliki pengalaman proyek akademik terkait sistem IoT dan komunikasi LoRa.",
+            "Mengimplementasikan desain antarmuka menjadi halaman web responsif menggunakan HTML, CSS, Bootstrap, atau Tailwind CSS, serta membangun aplikasi web sederhana dengan PHP, Laravel, dan MySQL.",
         },
       ],
     },
@@ -251,22 +251,22 @@
       availabilityLabel: "Status Ketersediaan",
       availabilityStatus: "Terbuka untuk Peluang Baru",
       availabilityDesc:
-        "Terbuka untuk posisi full-time, magang, proyek freelance, maupun kolaborasi desain.",
+        "Terbuka untuk posisi full-time, magang, proyek freelance, maupun kolaborasi UI/UX Design & Web Development.",
       directEmail: "Kontak Email Langsung",
       elsewhere: "Media Sosial & Portofolio",
     },
     // Footer
     footer: {
-      tagline: "UI/UX Designer · S1 Teknik Informatika",
+      tagline: "UI/UX Designer · Web Developer · S1 Teknik Informatika",
       designedWith: "Dirancang dengan rapi & sederhana.",
     },
     // Resume Modal
     resume: {
       title: "Curriculum Vitae",
       savePdf: "Unduh PDF",
-      subtitle: "UI/UX Designer · S1 Teknik Informatika",
+      subtitle: "UI/UX Designer · Web Developer · S1 Teknik Informatika",
       summary:
-        "Lulusan S1 Teknik Informatika Telkom University Purwokerto (IPK 3,84/4,00) dengan pengalaman di bidang UI/UX Design serta desain grafis. Terbiasa merancang antarmuka website dan aplikasi mobile mulai dari menyusun struktur informasi, user flow, dan wireframe, hingga membuat prototipe interaktif menggunakan Figma.",
+        "Lulusan S1 Teknik Informatika Telkom University Purwokerto (IPK 3,84/4,00) dengan fokus utama pada UI/UX Design serta pengalaman dalam Web Development dan desain grafis. Terbiasa merancang antarmuka website dan aplikasi mobile di Figma, serta mengimplementasikan aplikasi web menggunakan Laravel, PHP, MySQL, Bootstrap, dan Tailwind CSS.",
       education: "Riwayat Pendidikan",
       educationDegree:
         "S1 Teknik Informatika — Telkom University Purwokerto",
@@ -287,13 +287,14 @@
       theChallenge: "Tantangan Masalah",
       designSolution: "Solusi Desain",
       keyDeliverables: "Fitur & Hasil Utama",
+      gallery: "Pratinjau Antarmuka & Galeri",
       close: "Tutup",
     },
     // Projects data
     projects: [
       {
         id: "saras-ai",
-        category: "Kesehatan · AI · Mobile",
+        category: "UI/UX · Mobile App",
         description:
           "Aplikasi kesehatan berbasis AI yang menghadirkan pemantauan kondisi tubuh, rekomendasi gaya hidup, dan pengingat obat dalam satu platform terpadu.",
         overview:
@@ -313,7 +314,7 @@
       },
       {
         id: "lazismu",
-        category: "Redesain Website & UX",
+        category: "UI/UX · Website Redesign",
         description:
           "Redesain menyeluruh antarmuka website LAZISMU Banyumas guna mengoptimalkan arsitektur informasi, alur donasi online, dan transparansi laporan penyaluran dana kemanusiaan.",
         overview:
@@ -332,8 +333,49 @@
         ],
       },
       {
+        id: "chili-aiot",
+        category: "Web Development · AIoT",
+        description:
+          "Dashboard web untuk memantau kondisi lingkungan pembibitan cabai rawit secara real-time, lengkap dengan integrasi sensor IoT (MQTT) dan analisis perawatan berbasis Gemini AI.",
+        overview:
+          "Dashboard monitoring berbasis web yang dibangun sebagai proyek Tugas Akhir untuk memantau kondisi lingkungan pembibitan cabai rawit secara real-time. Sistem ini menerima data sensor melalui jalur LoRa dan MQTT ke database MariaDB, lalu memadukannya dengan Gemini AI untuk menganalisis kondisi bibit serta memberi rekomendasi perawatan.",
+        problem:
+          "Pemantauan pembibitan cabai secara manual menyulitkan pengamatan perubahan iklim mikro—seperti suhu, kelembaban, dan pH tanah—yang cepat berubah dan berdampak pada pertumbuhan bibit.",
+        solution:
+          "Merancang dan membangun dashboard responsif dengan Laravel dan Tailwind CSS yang terhubung ke Python MQTT Bridge serta MariaDB, dilengkapi grafik pemantauan langsung, ekspor log CSV, dan analisis otomatis dari Gemini AI.",
+        role: "Web & IoT Developer",
+        timeline: "Tugas Akhir (2025–2026)",
+        keyFeatures: [
+          "Monitoring real-time untuk suhu udara, kelembaban udara, kelembaban tanah, pH tanah, dan intensitas cahaya dengan grafik pemantauan",
+          "Analisis kondisi lingkungan dan rekomendasi perawatan bibit menggunakan Gemini AI",
+          "Riwayat data monitoring (Monitoring Logs) lengkap dengan fitur ekspor ke format CSV",
+          "Alur integrasi data sensor: ESP32 → LoRa → ESP32 Receiver → MQTT → Python Bridge → MariaDB → Laravel Dashboard",
+        ],
+      },
+      {
+        id: "pawpal-web",
+        category: "Web Development · PHP",
+        description:
+          "Aplikasi web untuk mengelola layanan penitipan hewan peliharaan—mulai dari data hewan, transaksi, hak akses pengguna, hingga ekspor laporan PDF.",
+        overview:
+          "PawPal Web adalah sistem manajemen penitipan hewan peliharaan berbasis web yang memudahkan pengelolaan data hewan, pencatatan transaksi, manajemen pengguna, serta penyusunan laporan. Dilengkapi dashboard khusus administrator dan pengguna sehingga operasional layanan terkelola dalam satu platform.",
+        problem:
+          "Pengelolaan layanan penitipan hewan secara manual rentan menimbulkan kesalahan pencatatan data hewan, riwayat transaksi, dan pembuatan laporan operasional berkala.",
+        solution:
+          "Membangun aplikasi web menggunakan PHP Native, MySQL, dan Bootstrap dengan pemisahan hak akses admin dan pengguna, manajemen CRUD data hewan serta transaksi, hingga fitur ekspor laporan ke PDF.",
+        role: "Web Developer",
+        timeline: "2024",
+        keyFeatures: [
+          "Dashboard admin dan pengguna untuk memantau serta mengelola aktivitas layanan penitipan",
+          "Pet Management: pengelolaan data hewan peliharaan (tambah, ubah, hapus, dan penyimpanan informasi)",
+          "Transaction Management: pencatatan dan pengelolaan transaksi penitipan hewan secara terstruktur",
+          "User Authentication: sistem login, registrasi, serta pembagian hak akses berdasarkan peran pengguna",
+          "Report Management: penyajian laporan operasional lengkap dengan fitur ekspor ke format PDF",
+        ],
+      },
+      {
         id: "travel-app",
-        category: "Perjalanan · Mobile",
+        category: "UI/UX · Mobile App",
         description:
           "Asisten perjalanan mobile untuk perencanaan trip, pemesanan, eksplorasi destinasi, dan pembaruan real-time.",
         overview:
@@ -353,7 +395,7 @@
       },
       {
         id: "pawpal",
-        category: "Perawatan Hewan · Aplikasi Manajemen",
+        category: "UI/UX · Mobile App",
         description:
           "Aplikasi manajemen penitipan hewan yang memberi pengelola cara yang efisien dan terorganisir untuk menjalankan layanan boarding.",
         overview:
@@ -373,7 +415,7 @@
       },
       {
         id: "furniture-shop",
-        category: "E-commerce · Mobile",
+        category: "UI Design · Mobile App",
         description:
           "Konsep aplikasi e-commerce minimal untuk menelusuri, menyimpan, dan membeli furnitur.",
         overview:
@@ -393,7 +435,7 @@
       },
       {
         id: "courseku",
-        category: "Pendidikan · Mobile",
+        category: "UI/UX · Mobile App",
         description:
           "Konsep aplikasi belajar mobile dengan pengalaman onboarding bersih dan penelusuran kursus yang intuitif.",
         overview:
@@ -431,11 +473,11 @@
       availability: "Open for project collaborations",
       scrollToExplore: "Scroll to explore",
       tagline:
-        "Informatics Engineering graduate & UI/UX Designer focused on designing clean, clear, and easy-to-use web and mobile interfaces.",
+        "Informatics Engineering graduate focused on UI/UX Design and building clean, practical, and easy-to-use websites.",
       statsProjects: "Completed Projects",
       statsAwards: "Honors & Awards",
       statsDesigningSince: "Started Designing",
-      statsTag: "UI/UX · Visual Design",
+      statsTag: "UI/UX · Web Development",
     },
     // About
     about: {
@@ -443,18 +485,18 @@
       quote:
         "Good design starts with understanding what users need, then presenting it through a simple and comfortable interface.",
       bio1:
-        "I'm Dimas Sodiin, an Informatics Engineering graduate from Telkom University Purwokerto (GPA 3.84/4.00) focusing on UI/UX and graphic design. I enjoy crafting web and mobile interfaces that are neat and consistent.",
+        "I'm Dimas Sodiin, an Informatics Engineering graduate from Telkom University Purwokerto (GPA 3.84/4.00) with a primary focus on UI/UX and graphic design. Alongside designing web and mobile interfaces, I also build functional websites.",
       bio2:
-        "With an informatics background, I work through user flows, wireframes, and interactive prototypes in Figma, while keeping basic web development principles in mind so designs stay practical to build.",
+        "With an informatics background, I work through user flows, wireframes, and Figma prototypes, and have hands-on experience implementing web interfaces with HTML, CSS, Bootstrap, Tailwind CSS, PHP, and Laravel.",
       profileLabel: "Profile Overview",
       roleLabel: "Primary Role",
-      roleVal: "UI/UX Designer",
+      roleVal: "UI/UX Designer & Web Developer",
       backgroundLabel: "Education",
       backgroundVal: "B.Sc. Informatics Engineering, Telkom University Purwokerto",
       focusLabel: "Core Focus",
-      focusVal: "UI/UX Design · Interactive Prototyping · Design Systems",
+      focusVal: "UI/UX Design · Prototyping · Web Development",
       toolsLabel: "Core Tools",
-      toolsVal: "Figma · Illustrator · Canva · VS Code",
+      toolsVal: "Figma · Illustrator · VS Code · Laravel",
       locationLabel: "Location",
       locationVal: "Banyumas, Central Java, Indonesia",
       statsProjects: "Featured Projects",
@@ -467,7 +509,7 @@
       sectionLabel: "Selected Work",
       heading: "Projects designed with purpose.",
       subtitle:
-        "A collection of website and mobile app interface designs built around everyday user needs.",
+        "A collection of interface design projects and web implementations built for everyday user needs.",
       viewOnBehance: "View more on Behance",
     },
     // Experience
@@ -593,16 +635,16 @@
         },
         {
           num: "04",
-          title: "Web & Technical Basics",
+          title: "Web Development",
           skills: [
             "HTML & CSS",
-            "JavaScript (Basics)",
-            "PHP (Basics)",
-            "Flutter (Basics)",
+            "Tailwind & Bootstrap",
+            "PHP & Laravel",
+            "MySQL",
             "IoT & LoRa",
           ],
           description:
-            "Understanding web and mobile development fundamentals to support design implementation, alongside academic project experience with IoT and LoRa systems.",
+            "Translating interface designs into responsive web pages using HTML, CSS, Bootstrap, or Tailwind CSS, and building practical web applications with PHP, Laravel, and MySQL.",
         },
       ],
     },
@@ -665,22 +707,22 @@
       availabilityLabel: "Availability Status",
       availabilityStatus: "Open for New Opportunities",
       availabilityDesc:
-        "Open to full-time roles, freelance projects, and design collaborations.",
+        "Open to full-time roles, internships, freelance projects, and UI/UX or Web Development collaborations.",
       directEmail: "Direct Email",
       elsewhere: "Social Profiles & Links",
     },
     // Footer
     footer: {
-      tagline: "UI/UX Designer · Informatics Engineering Graduate",
+      tagline: "UI/UX Designer · Web Developer · Informatics Engineering",
       designedWith: "Designed simply and with care.",
     },
     // Resume Modal
     resume: {
       title: "Curriculum Vitae",
       savePdf: "Download PDF",
-      subtitle: "UI/UX Designer · Informatics Engineering Graduate",
+      subtitle: "UI/UX Designer · Web Developer · Informatics Engineering",
       summary:
-        "Informatics Engineering graduate from Telkom University Purwokerto (GPA 3.84/4.00) with experience in UI/UX and graphic design. Comfortable designing web and mobile interfaces from information architecture, user flows, and wireframes to interactive prototypes in Figma.",
+        "Informatics Engineering graduate from Telkom University Purwokerto (GPA 3.84/4.00) focusing on UI/UX Design, with hands-on experience in Web Development and graphic design. Comfortable designing web and mobile interfaces in Figma and implementing web applications using Laravel, PHP, MySQL, Bootstrap, and Tailwind CSS.",
       education: "Education History",
       educationDegree:
         "B.Sc. Informatics Engineering — Telkom University Purwokerto",
@@ -701,13 +743,14 @@
       theChallenge: "The Problem",
       designSolution: "Design Solution",
       keyDeliverables: "Key Deliverables",
+      gallery: "Interface Preview & Gallery",
       close: "Close",
     },
     // Projects data
     projects: [
       {
         id: "saras-ai",
-        category: "Health · AI · Mobile",
+        category: "UI/UX · Mobile App",
         description:
           "An AI-powered health app offering health monitoring, lifestyle recommendations, and medication support in one place.",
         overview:
@@ -727,7 +770,7 @@
       },
       {
         id: "lazismu",
-        category: "Website Redesign · UX",
+        category: "UI/UX · Website Redesign",
         description:
           "A comprehensive website redesign for LAZISMU Banyumas, optimizing information architecture, online donation funnels, and transparent relief fund reporting.",
         overview:
@@ -746,8 +789,49 @@
         ],
       },
       {
+        id: "chili-aiot",
+        category: "Web Development · AIoT",
+        description:
+          "A web dashboard for real-time environmental monitoring of cayenne pepper nurseries, integrated with IoT sensors via MQTT and Gemini AI care recommendations.",
+        overview:
+          "A web-based monitoring dashboard built for a final-year thesis project to track environmental conditions in cayenne pepper nurseries in real time. It ingests sensor telemetry over LoRa and MQTT into MariaDB, and integrates Gemini AI to analyze conditions and suggest seedling care actions.",
+        problem:
+          "Manual inspection in chili nurseries makes it hard to catch rapid microclimate shifts—such as temperature, humidity, and soil pH—that directly affect young seedling growth.",
+        solution:
+          "Built a responsive Laravel and Tailwind CSS dashboard connected to a Python MQTT bridge and MariaDB, featuring live sensor charts, CSV log exports, and automated Gemini AI insights.",
+        role: "Web & IoT Developer",
+        timeline: "Final Project (2025–2026)",
+        keyFeatures: [
+          "Real-time monitoring of air temperature, air humidity, soil moisture, soil pH, and light intensity with trend charts",
+          "Automated environmental analysis and seedling care recommendations powered by Gemini AI",
+          "Historical monitoring logs with CSV data export",
+          "End-to-end sensor pipeline: ESP32 → LoRa → ESP32 Receiver → MQTT → Python Bridge → MariaDB → Laravel Dashboard",
+        ],
+      },
+      {
+        id: "pawpal-web",
+        category: "Web Development · PHP",
+        description:
+          "A web application for managing pet boarding services—covering pet records, transactions, role-based access, and PDF report exports.",
+        overview:
+          "PawPal Web is a web-based pet care management system built to streamline pet records, transaction tracking, user management, and reporting. Equipped with dedicated administrator and user dashboards to keep daily boarding operations organized in a single platform.",
+        problem:
+          "Manual pet boarding administration often leads to scattered pet records, error-prone transaction tracking, and time-consuming operational reporting.",
+        solution:
+          "Developed a web application using native PHP, MySQL, and Bootstrap featuring role-based authentication, full CRUD for pets and transactions, and automated PDF report generation.",
+        role: "Web Developer",
+        timeline: "2024",
+        keyFeatures: [
+          "Dedicated administrator and user dashboards to access and manage system activities",
+          "Pet Management: create, read, update, and delete pet records and care details",
+          "Transaction Management: structured recording and tracking of pet boarding transactions",
+          "User Authentication: login, registration, and role-based access control",
+          "Report Management: operational reporting with built-in PDF export",
+        ],
+      },
+      {
         id: "travel-app",
-        category: "Travel · Mobile",
+        category: "UI/UX · Mobile App",
         description:
           "A mobile travel assistant for trip planning, bookings, destination discovery, and real-time updates.",
         overview:
@@ -767,7 +851,7 @@
       },
       {
         id: "pawpal",
-        category: "Pet Care · Management App",
+        category: "UI/UX · Mobile App",
         description:
           "A pet boarding management app giving managers an efficient, organized way to run boarding services.",
         overview:
@@ -787,7 +871,7 @@
       },
       {
         id: "furniture-shop",
-        category: "E-commerce · Mobile",
+        category: "UI Design · Mobile App",
         description:
           "A minimal e-commerce app concept for browsing, saving, and buying furniture.",
         overview:
@@ -807,7 +891,7 @@
       },
       {
         id: "courseku",
-        category: "Education · Mobile",
+        category: "UI/UX · Mobile App",
         description:
           "A mobile learning app concept with a clean onboarding and course browsing experience.",
         overview:

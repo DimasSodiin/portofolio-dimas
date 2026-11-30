@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import Image from "next/image";
-import { X, ArrowSquareOut } from "@phosphor-icons/react";
+import { X, ArrowSquareOut, GithubLogo } from "@phosphor-icons/react";
 import { useLanguage } from "@/i18n/LanguageContext";
 
 export interface Project {
@@ -15,6 +15,8 @@ export interface Project {
   image: string;
   behanceUrl?: string;
   figmaUrl?: string;
+  githubUrl?: string;
+  gallery?: string[];
   steppedPanel?: boolean;
   details: {
     overview: string;
@@ -71,6 +73,18 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
 
           {/* Action buttons + Close */}
           <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3.5 py-1.5 sm:py-2 text-[9px] sm:text-[11px] font-mono uppercase tracking-wider sm:tracking-widest text-text-primary border border-border-medium bg-surface-tint hover:bg-bg-hover hover:border-border-strong transition-colors font-medium shrink-0"
+              >
+                <GithubLogo size={13} weight="bold" className="shrink-0" />
+                <span>GitHub</span>
+                <ArrowSquareOut size={12} weight="bold" className="shrink-0" />
+              </a>
+            )}
             {project.figmaUrl && (
               <a
                 href={project.figmaUrl}
@@ -197,6 +211,31 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               ))}
             </div>
           </div>
+
+          {/* Project Gallery */}
+          {project.gallery && project.gallery.length > 0 && (
+            <div className="space-y-3 sm:space-y-4">
+              <h3 className="font-mono text-[10px] sm:text-[11px] text-text-primary tracking-[0.18em] uppercase border-b border-border-medium pb-2 sm:pb-3">
+                {t.projectModal.gallery}
+              </h3>
+              <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {project.gallery.map((imgSrc, idx) => (
+                  <div
+                    key={idx}
+                    className="relative w-full h-[180px] sm:h-[220px] overflow-hidden bg-bg-secondary border border-border-subtle group/thumb"
+                  >
+                    <Image
+                      src={imgSrc}
+                      alt={`${project.title} preview ${idx + 1}`}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 380px"
+                      className="object-cover object-top transition-transform duration-300 group-hover/thumb:scale-105"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* Tags + Close */}
           <div className="border-t border-border-medium pt-6 sm:pt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">

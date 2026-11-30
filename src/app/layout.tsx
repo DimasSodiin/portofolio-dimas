@@ -41,23 +41,24 @@ const geistMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Dimas Sodiin — UI/UX Designer & Lulusan Teknik Informatika",
+  title: "Dimas Sodiin — UI/UX Designer & Web Developer",
   description:
-    "Dimas Sodiin adalah UI/UX Designer dan lulusan S1 Teknik Informatika Telkom University Purwokerto yang berfokus merancang antarmuka web dan aplikasi mobile yang rapi, jelas, dan mudah digunakan.",
+    "Dimas Sodiin adalah UI/UX Designer, Web Developer, dan lulusan S1 Teknik Informatika Telkom University Purwokerto yang berfokus merancang antarmuka web dan aplikasi mobile yang rapi serta membangun website fungsional.",
   keywords: [
     "Dimas Sodiin",
     "UI/UX Designer",
+    "Web Developer",
     "Teknik Informatika",
     "Product Designer",
-    "Design System",
-    "Desainer Indonesia",
+    "Laravel",
+    "PHP",
     "Figma",
     "Front-End Development",
   ],
   openGraph: {
-    title: "Dimas Sodiin — UI/UX Designer & Lulusan Teknik Informatika",
+    title: "Dimas Sodiin — UI/UX Designer & Web Developer",
     description:
-      "Merancang pengalaman digital yang menyeimbangkan kegunaan, kejelasan visual, dan teknologi.",
+      "Merancang dan membangun pengalaman digital yang menyeimbangkan kegunaan, kejelasan visual, dan teknologi.",
     url: "https://dimassodiin.com",
     siteName: "Portofolio Dimas Sodiin",
     locale: "id_ID",
